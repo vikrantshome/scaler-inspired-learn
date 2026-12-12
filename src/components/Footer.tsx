@@ -125,7 +125,7 @@ const Footer = () => {
           </div>
           <div className="flex flex-col items-center justify-between gap-4 md:flex-row">
             <p className="text-sm text-primary-foreground/50">
-              © 2024 Naviksha AI. All rights reserved.
+              © 2026 Naviksha AI. All rights reserved.
             </p>
             <p className="text-xs text-primary-foreground/50">
               Part of The National Career Counselling Initiative (NCCi)
